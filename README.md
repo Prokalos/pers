@@ -15,12 +15,10 @@ Schrijf je over Prokalos? Hier vind je een korte tekst en de logo's.
 
 Prokalos ondersteunt de leerkracht in het primair onderwijs: één platform met modules, zoals rapportfolio en beoordelingen. Elke school zet aan wat zij nodig heeft.
 
-| | |
-| --- | --- |
-| Voor wie | Leerkrachten, scholen en besturen in het primair onderwijs |
-| Status | In ontwikkeling, nog niet publiek beschikbaar |
-| Maker | [Cyntax](https://cyntax.dev) in Deventer, ook de maker van [Klasblad](https://github.com/Klasblad) |
-| Website | [prokalos.nl](https://prokalos.nl) |
+- Voor wie: Leerkrachten, scholen en besturen in het primair onderwijs
+- Status: In ontwikkeling, nog niet publiek beschikbaar
+- Maker: [Cyntax](https://cyntax.dev) in Deventer, ook de maker van [Klasblad](https://github.com/Klasblad)
+- Website: [prokalos.nl](https://prokalos.nl)
 
 ## Logo's
 
