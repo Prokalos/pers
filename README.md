@@ -31,7 +31,7 @@ Prokalos ondersteunt de leerkracht in het primair onderwijs: één platform met 
 
 [Download alles als ZIP](https://github.com/Prokalos/pers/archive/refs/heads/master.zip)
 
-De logo's zijn van Cyntax. Wil je ze gebruiken? Mail ons vooraf, en laat de kleuren en verhoudingen zoals ze zijn.
+© Cyntax. Alle rechten voorbehouden. De logo's gebruiken mag alleen met onze toestemming. Mail ons vooraf, en laat de kleuren en verhoudingen zoals ze zijn.
 
 ## Contact
 
