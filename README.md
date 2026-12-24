@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://prokalos.nl">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="logos/Prokalos-white.svg">
-      <img src="logos/Prokalos.svg" alt="Prokalos" width="380">
+      <source media="(prefers-color-scheme: dark)" srcset="logos/Prokalos-logo-wit.svg">
+      <img src="logos/Prokalos-logo.svg" alt="Prokalos" width="380">
     </picture>
   </a>
 </p>
@@ -24,10 +24,10 @@ Prokalos ondersteunt de leerkracht in het primair onderwijs: één platform met 
 
 | Logo | Voor drukwerk en web | Voor documenten |
 | --- | --- | --- |
-| Kleur, op een lichte achtergrond | [SVG](logos/Prokalos.svg) | [PNG](logos/Prokalos.png) |
-| Wit, op een donkere achtergrond | [SVG](logos/Prokalos-white.svg) | [PNG](logos/Prokalos-white.png) |
-| Zwart, voor drukwerk in één kleur | [SVG](logos/Prokalos-black.svg) | [PNG](logos/Prokalos-black.png) |
-| Alleen de uil | [SVG](logos/Owl.svg) | [PNG](logos/Owl.png) |
+| Kleur, op een lichte achtergrond | [SVG](logos/Prokalos-logo.svg) | [PNG](logos/Prokalos-logo.png) |
+| Wit, op een donkere achtergrond | [SVG](logos/Prokalos-logo-wit.svg) | [PNG](logos/Prokalos-logo-wit.png) |
+| Zwart, voor drukwerk in één kleur | [SVG](logos/Prokalos-logo-zwart.svg) | [PNG](logos/Prokalos-logo-zwart.png) |
+| Beeldmerk: alleen de uil | [SVG](logos/Prokalos-beeldmerk.svg) | [PNG](logos/Prokalos-beeldmerk.png) |
 
 [Download alles als ZIP](https://github.com/Prokalos/pers/archive/refs/heads/master.zip)
 
